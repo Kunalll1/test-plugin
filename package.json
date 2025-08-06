@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@wordpress/scripts": "^30.20.0"
+  }
+}
